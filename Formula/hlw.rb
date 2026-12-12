@@ -1,9 +1,9 @@
 class Hlw < Formula
   desc "Launch AI coding agents against configurable endpoints, picking the model at launch"
   homepage "https://github.com/first-it-consulting/hlw"
-  url "https://github.com/first-it-consulting/hlw/archive/refs/tags/v0.1.6.tar.gz"
-  version "0.1.6"
-  sha256 "80be3b9ee9e7f65d8f3eb056b13ace1f72a2b1e7b83931f67f8e46150ef5ab8d"
+  url "https://github.com/first-it-consulting/hlw/archive/refs/tags/v0.1.7.tar.gz"
+  version "0.1.7"
+  sha256 "3519960663c7807441eb6930149296c92b8e135827f50a2f81bca0a8dd270777"
   license "MIT"
 
   depends_on "go" => :build
